@@ -1,0 +1,5 @@
+<footer class="footer mt-5">
+    <div class="container text-center">
+        <p>&copy; {{ date('Y') }} {{ $brandName }}.</p>
+    </div>
+</footer>
